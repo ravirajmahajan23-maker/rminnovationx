@@ -1,4 +1,4 @@
-0s
+1s
 Run npm run build
 
 > rm-innovationx-website@1.0.0 build
@@ -6,20 +6,18 @@ Run npm run build
 
 vite v6.4.6 building for production...
 transforming...
+✗ Build failed in 75ms
 ✓ 4 modules transformed.
-✗ Build failed in 66ms
 error during build:
 [vite:esbuild] Transform failed with 1 error:
-/home/runner/work/rminnovationx/rminnovationx/src/App.jsx:12:4: ERROR: Unexpected closing "ReactDOM.createRoot" tag does not match opening "React.StrictMode" tag
-file: /home/runner/work/rminnovationx/rminnovationx/src/App.jsx:12:4
+/home/runner/work/rminnovationx/rminnovationx/src/App.jsx:1:1: ERROR: Syntax error "s"
+file: /home/runner/work/rminnovationx/rminnovationx/src/App.jsx:1:1
 
-Unexpected closing "ReactDOM.createRoot" tag does not match opening "React.StrictMode" tag
-10 |        <App />
-11 |      </HashRouter>
-12 |    </ReactDOM.createRoot>
-   |      ^
-13 |  );
-14 |  
+Syntax error "s"
+1  |  0s
+   |   ^
+2  |  Run npm run build
+3  |  
 
     at failureErrorWithLog (/home/runner/work/rminnovationx/rminnovationx/node_modules/esbuild/lib/main.js:1467:15)
     at /home/runner/work/rminnovationx/rminnovationx/node_modules/esbuild/lib/main.js:736:50
