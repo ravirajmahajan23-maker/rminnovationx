@@ -1,3 +1,4 @@
+
 name: Deploy RM InnovationX
 on:
   push:
@@ -18,7 +19,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
       - run: npm install
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
